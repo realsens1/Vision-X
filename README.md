@@ -21,7 +21,7 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/realsens1/Vision-X/re
 
 ## Notes
 
-- Works best on mobile executors, but also runs on PC
+- Works best on mobile executors better then pc
 
 ## Credits
 
