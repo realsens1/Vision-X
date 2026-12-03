@@ -25,4 +25,4 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/realsens1/Vision-X/re
 
 ## Credits
 
-Made by realsens1, realsens1 on discord
+Made by realsens1 on Discord. 
